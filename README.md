@@ -105,7 +105,7 @@ Search the project for `FIXME-INSIDER` to find every value to replace.
 | Partner name | `PARTNER_NAME` at the top of `www/js/index.js` |
 | Partner name (Android test device and deep links) | `manifestPlaceholders` → `partner` in `platforms/android/app/build.gradle` |
 | Partner name (iOS test device and deep links) | the `insideryourpartnername` URL scheme in `config.xml` → `platform ios` → `CFBundleURLTypes`; replace `yourpartnername` |
-| iOS bundle identifier | `widget id` in `config.xml` (default `com.useinsider.demo.external`) |
+| iOS bundle identifier | `widget id` in `config.xml` (default `com.useinsider.demo.internal`) |
 | Android application ID | `android-packageName` in `config.xml` (default `com.useinsider.ecommerce`) |
 | App Group | `group.com.useinsider.mobile-ios`: `initInsider` in `www/js/index.js`, `APP_GROUP` in both extensions, the two extension `.entitlements` files and the `com.apple.security.application-groups` entries in `config.xml` |
 
